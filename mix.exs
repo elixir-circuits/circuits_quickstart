@@ -49,10 +49,11 @@ defmodule CircuitsQuickstart.MixProject do
   defp deps do
     [
       # Dependencies for all targets
-      {:nerves, "~> 2.0.0-pre.2", runtime: false},
+      {:nerves, "~> 2.0.0-pre.13", runtime: false},
       {:ring_logger, "~> 0.11.7"},
       {:logger_backends, "~> 1.0"},
       {:toolshed, "~> 0.3"},
+      {:precompiled, "~> 0.10.6"},
 
       # Circuits projects
       {:circuits_uart, "~> 1.3"},
@@ -60,12 +61,11 @@ defmodule CircuitsQuickstart.MixProject do
       {:circuits_i2c, "~> 2.0"},
       {:circuits_spi, "~> 2.0"},
       {:pinout, "~> 0.1"},
-      {:ramoops_logger, "~> 0.4", targets: @pstore_targets},
 
       # Dependencies for all targets except :host
-      {:nerves_runtime, "~> 0.13.0", targets: @all_targets},
       {:nerves_pack, "~> 0.7.0", targets: @all_targets},
       {:nerves_ssh, "~> 1.2", targets: @all_targets},
+      {:ramoops_logger, "~> 0.4", targets: @pstore_targets},
       {:vintage_net_wifi, "~> 0.12.11", targets: @all_targets},
 
       # Dependencies for specific targets

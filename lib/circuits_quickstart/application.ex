@@ -11,6 +11,9 @@ defmodule CircuitsQuickstart.Application do
       setup_wifi()
     end
 
+    # Provide a Mix.install/2 implementation for IEx use
+    _ = Precompiled.MixShim.define()
+
     # See https://elixir.hexdocs.pm/Supervisor.html
     # for other strategies and supported options
     opts = [strategy: :one_for_one, name: CircuitsQuickstart.Supervisor]
