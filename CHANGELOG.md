@@ -4,6 +4,18 @@
 -->
 # Changelog
 
+## v0.19.0 - 2026-12-10
+
+This releases adds support for
+[Precompiled](https://compatibility.nerves-project.org/precompiled) which makes
+it possible to run `Mix.install/1` at the IEx prompt to dynamically install
+Hex.pm packages. This works for packages that include native code. Please see
+the Precompiled website for providing feedback on Discord or GitHub.
+
+* Updates
+  * Add `precompiled` to support `Mix.install/1`
+  * Update Nerves systems to include USB2Shell fixes
+
 ## v0.18.3 - 2026-11-26
 
 * Updates
