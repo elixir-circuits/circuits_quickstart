@@ -256,8 +256,15 @@ jobs:
           name: Make it official
           command: gh release edit $CIRCLE_TAG --repo $CIRCLE_PROJECT_USERNAME/$CIRCLE_PROJECT_REPONAME --draft=false
 
+  checks-passed:
+    docker:
+      - image: alpine:3
+    steps:
+      - run: echo "All checks passed"
+
 workflows:
   build_deploy:
+    max_auto_reruns: 2
     jobs:
       - build_qemu_aarch64:
           context: org-global
@@ -343,3 +350,6 @@ workflows:
               ignore: /.*/
             tags:
               only: /v.*/
+
+      - checks-passed:
+          requires: [build_qemu_aarch64, build_trellis, build_rpi0_2, build_rpi5, build_rpi4, build_rpi3a, build_rpi3, build_rpi2, build_rpi, build_rpi0, build_bbb, build_mangopi_mq_pro, check-license]
