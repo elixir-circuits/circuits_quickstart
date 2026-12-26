@@ -20,8 +20,12 @@ config :logger, :default_handler, false
 # * See https://ssh-subsystem-fwup.hexdocs.pm/readme.html for firmware updates
 
 config :nerves_ssh,
+  # Minimum password hash iterations since hardcoded password
+  pbkdf2_iterations: 1000,
+  # Hashed version of "circuits"
+  unlisted_user_password:
+    "pbkdf2_sha256$1000$cb1a0d6a53736278bd7d3611891493bb$NCZt4Bw+qEJqVZc7yhBTwtBGgjB0umdWAzebYeWz8PA=",
   daemon_option_overrides: [
-    pwdfun: {CircuitsQuickstart, :ssh_check_pass, 2},
     auth_method_kb_interactive_data: {CircuitsQuickstart, :ssh_show_prompt, 3}
   ]
 
