@@ -4,7 +4,7 @@ defmodule CircuitsQuickstart.MixProject do
   use Mix.Project
 
   @app :circuits_quickstart
-  @version "0.19.0"
+  @version "0.19.1"
   @all_targets [
     :rpi,
     :rpi0,

@@ -4,6 +4,11 @@
 -->
 # Changelog
 
+## v0.19.1 - 2026-12-26
+
+* Updates
+  * Upgrade all dependencies and start using NervesSSH 2.0
+
 ## v0.19.0 - 2026-12-10
 
 This releases adds support for
