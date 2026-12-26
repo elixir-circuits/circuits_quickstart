@@ -64,7 +64,7 @@ defmodule CircuitsQuickstart.MixProject do
 
       # Dependencies for all targets except :host
       {:nerves_pack, "~> 0.7.0", targets: @all_targets},
-      {:nerves_ssh, "~> 1.2", targets: @all_targets},
+      {:nerves_ssh, "~> 2.0", targets: @all_targets},
       {:ramoops_logger, "~> 0.4", targets: @pstore_targets},
       {:vintage_net_wifi, "~> 0.12.11", targets: @all_targets},
 
