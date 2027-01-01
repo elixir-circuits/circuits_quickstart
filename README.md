@@ -31,7 +31,7 @@ devices require a HDMI monitor and keyboard or a wired Ethernet connection.
 For this tutorial, you'll also need the following:
 
 * 1 MicroSD card
-* [fwup](https://github.com/fhunleth/fwup) or [etcher](https://www.balena.io/etcher/) for burning firmware to the MicroSD card
+* [fwup](https://github.com/fwup-home/fwup) or [etcher](https://www.balena.io/etcher/) for burning firmware to the MicroSD card
 * 1 LED
 * 1 100-500 Ohm resistor
 * 1 breadboard
@@ -177,7 +177,7 @@ is so new, it may be required to perform a fresh install using the above
 instructions in the future.
 
 To see the current progress of the GRiSP 2 port to Nerves, see
-[nerves_system_grisp2](https://github.com/fhunleth/nerves_system_grisp2).
+[nerves_system_grisp2](https://github.com/nerves-project/nerves_system_grisp2).
 
 ## Testing the Firmware
 
